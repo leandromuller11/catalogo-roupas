@@ -1,16 +1,23 @@
-# React + Vite
+# 👔 Fashion Store - Catálogo de Roupas
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Bem-vindo ao projeto **Fashion Store**, um catálogo moderno de roupas desenvolvido com **React** e **Vite**. Este projeto foca em uma experiência de usuário elegante, incluindo trilha sonora imersiva e formulário de contato dinâmico.
 
-Currently, two official plugins are available:
+## 🚀 Funcionalidades
+* **Vitrine de Produtos:** Exibição organizada de roupas masculinas e femininas.
+* **Music Player:** Trilha sonora Deep House (Jan Blomqvist) integrada para uma experiência de loja premium.
+* **Formulário de Contato:** Inclui validação, seletor de assunto dark mode e campo para telefone.
+* **Design Responsivo:** Totalmente estilizado com **Tailwind CSS**.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🛠️ Tecnologias Utilizadas
+* React.js
+* Vite
+* Tailwind CSS
+* Lucide React (Ícones)
 
-## React Compiler
+## 📦 Como rodar o projeto
+1. Clone o repositório
+2. Instale as dependências: `npm install`
+3. Inicie o servidor: `npm run dev`
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+Desenvolvido por [Leandro Müller](https://github.com/leandromuller11)
