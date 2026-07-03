@@ -25,11 +25,11 @@ function App() {
       "Rain Jacket Women Windbreaker Striped Climbing":
         "Jaqueta Corta-Vento Feminina Listrada",
       "MBJ Women's Solid Short Sleeve Boat Neck V":
-        "Blusa Feminina Manga Curta Decote Barco",
+        "Roupa Feminina Manga Curta Decote Barco",
       "Opna Women's Short Sleeve Moisture":
         "Blusa Feminina Manga Curta Confortável",
       "DANVOUY Womens T Shirt Casual Cotton Short":
-        "Camiseta Casual Feminina Algodão",
+        "Camisa Casual Feminina Algodão",
       "Lock and Love Women's Removable Hooded Faux":
         "Jaqueta Feminina com Capuz Removível",
       "BIYLACLESEN Women's 3-in-1 Snowboard Jacket Winter":
